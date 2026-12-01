@@ -71,17 +71,16 @@ Lượt 2A202603396 mở được câu chuyện cụ thể về bài thực hàn
 2. **Điểm cần làm tốt hơn:** Cần hỏi xác nhận rõ mốc thời gian nộp bài (có nằm trong 7 ngày gần nhất không) và dùng câu hỏi mở trung tính hơn thay vì gợi sẵn “có bị cấn ở chỗ nào không”. Nên probe thêm về việc người tham gia đã đối chiếu/sửa cụ thể phần nào trước khi nộp, mất bao lâu cho từng bước, và kết quả hay phản hồi nhận được sau khi nộp; phần mở đầu cũng nên nhắc rõ quyền không trả lời câu hỏi bất kỳ và không đánh giá năng lực.
 3. **Guide đã sửa ở đâu và vì sao:** Giữ nguyên cấu trúc Conversation Guide đã cập nhật ở trên; lượt phỏng vấn này củng cố thêm sự cần thiết của các probe về cách người học kiểm tra lại đầu ra của AI (user nhận điểm 9/10 từ ChatGPT nhưng vẫn không tin và càng lo hơn) và việc phân biệt giữa khó hiểu tiêu chí với nhu cầu xác nhận từ người có thẩm quyền.
 
-### Lê Quang Huy — 2A202603470
+## Lê Quang Huy — 2A202603470
 
-1. Câu hỏi giúp user kể tình huống cụ thể: 
-2. Điểm cần làm tốt hơn: 
-3. Guide đã sửa ở đâu và vì sao: 
-
+1. *Câu hỏi giúp user kể tình huống cụ thể:* Câu mở đầu “Trong vài ngày qua anh có nộp bài lab nào mà nộp xong mà cảm thấy phân vân hay là thắc mắc cái gì không ạ?” kết hợp với câu hỏi làm rõ “Cụ thể thì anh phân vân nhất ở đoạn nào?” giúp người tham gia kể cụ thể về bài Lab 14 đã nộp trong vài ngày qua, sự phân vân về mức độ trình bày phần chạy code và test trong báo cáo, cùng chuỗi hành động rà soát trước khi nộp trên LMS.
+2. *Điểm cần làm tốt hơn:* Cần hỏi sâu hơn về tiêu chí hoặc yêu cầu nguyên văn nào trong đề bài Lab 14 gây phân vân, cách người tham gia kiểm tra lại kết quả quét của AI, thời gian rà soát mất bao lâu, và kết quả hay phản hồi nhận được sau khi nộp bài. Ngoài ra, ở phần mở đầu nên nhắc rõ người tham gia có quyền từ chối trả lời bất kỳ câu hỏi nào theo đúng Conversation Guide.
+3. *Guide đã sửa ở đâu và vì sao:* Giữ nguyên cấu trúc Conversation Guide đã cập nhật ở trên; lượt phỏng vấn này tiếp tục củng cố sự cần thiết của các probe tách bạch nguyên nhân phân vân (người tham gia đã chủ động chừa thời gian nên không bị trễ deadline, nhưng vẫn thiếu chắc chắn về mức độ trình bày độ sâu báo cáo và các mục test tự động) cũng như probe về cách dùng/kiểm tra đầu ra của công cụ AI và kết quả sau khi nộp.
 ## 5. AI Support Log
 
 | Người dùng | AI/công cụ hỗ trợ | AI đã hỗ trợ gì | Kiểm tra và giới hạn |
 | --- | --- | --- | --- |
 | Đào Kiên Cường — 2A202603396 | ChatGPT/Codex | Hỗ trợ cấu trúc Interview Record từ transcript, tổng hợp nội dung các phần README và đề xuất probe bổ sung cho Conversation Guide. | Nội dung notes và README được đối chiếu với transcript có trong repo. Transcript không xác nhận kết quả chấm sau nộp, mức độ lặp lại của pain hay trải nghiệm của hai thành viên còn lại; README không khẳng định các điểm đó. Nhóm cần nghe lại recording và đối chiếu thêm hai Interview Record trước khi chốt kết luận chung. |
 | Nguyễn Hải Anh — 2A202603484 | Antigravity (Gemini 4 Hydrogen) | Chuyển bản ghi âm `2A202603484-recording.m4a` thành file transcript (`interview/2A202603484-transcript.md`), tổng hợp thành Interview Record (`interview/2A202603484-notes.md`), và soạn phần Practice Reflection và AI Support Log cá nhân trong `README.md`. | Nội dung transcript, notes và reflection được đối chiếu trực tiếp từ file audio `2A202603484-recording.m4a`. Audio không nêu rõ ngày nộp Lab 16 có nằm trong 7 ngày gần nhất hay không và chưa có thông tin về điểm số hoặc phản hồi sau khi nộp; các điểm này được ghi nhận đúng theo dữ liệu thực tế, không suy đoán thêm. |
-| Lê Quang Huy — 2A202603470 |  |  |  |
+| Lê Quang Huy — 2A202603470 | NotebookLM, Gemini | Chuyển bản ghi âm `2A202603470-recording.mp3` thành file transcript (`interview/2A202603470-transcript.md`) bằng NotebookLM; cấu trúc Interview Record (`interview/2A202603470-notes.md`) và soạn phần Practice Reflection cùng AI Support Log cá nhân trong `README.md` bằng Gemini. | Nội dung transcript, notes và reflection được đối chiếu trực tiếp với file ghi âm `2A202603470-recording.mp3` và chỉnh sửa các lỗi nhận diện từ vựng/tên file. Transcript không nêu rõ ngày nộp Lab 14 cụ thể, thời gian kiểm tra mất bao lâu và kết quả/điểm số sau khi nộp; các điểm này được ghi nhận đúng theo dữ liệu thực tế, không suy đoán thêm. |
 
